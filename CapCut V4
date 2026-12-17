@@ -1,0 +1,16 @@
+[
+  {
+    "id": "2837382",
+    "key": "TestV7",
+    "expiresAt": "2026-12-30",
+    "revoked": false,
+    "disabledReason": "Payment required."
+  },
+  {
+    "id": "*",
+    "key": "TestV8",
+    "expiresAt": "Lifetime",
+    "revoked": false,
+    "disabledReason": "Payment required."
+  }
+]
