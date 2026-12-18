@@ -2,14 +2,14 @@
   {
     "id": "null",
     "key": "null",
-    "expiresAt": "2026-12-30",
+    "expiresAt": "2020-12-12",
     "revoked": false,
     "disabledReason": "Payment required."
   },
   {
     "id": "null",
     "key": "null",
-    "expiresAt": "Lifetime",
+    "expiresAt": "2020-12-12",
     "revoked": false,
     "disabledReason": "Payment required."
   }
